@@ -1,4 +1,4 @@
-### Registrar varios estudiantes.
+### Buscar-estudiantes
 ## Identificación
 
 | Campo| Información|
