@@ -1,4 +1,4 @@
-### Buscar-estudiantes
+### Buscar-estudiante.
 ## Identificación
 
 | Campo| Información|
