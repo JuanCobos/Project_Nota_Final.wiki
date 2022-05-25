@@ -17,13 +17,16 @@
 ## Flujo
 | Actor | Sistema|
 | -----| ---- |
-| 1. Ingresar el codigo |  2. Validar que el codigo ya halla sido registrado.  |
-| 2. Escoger la materia.  | 4.Validar que la materia coincida con el codigo del estudiante ya registrado. |
-| 5. Imprimir los datos del estudiante registrado.  |  |
-
+| 1. Registrar los datos de entrada |    |
+| 2. Hacer click sobre el boton "Buscar"  | 3.Validar que los datos no esten vacios |
+|  | 4.Validar que los datos de entrada coincidan con un estudiante ya registrado. |
+|  | 5.Imprimir los datos del estudiante y la nota final. |
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 1.Ingresa un codigo de un estudiante no registrado | 1.1.Llevar a pantalla de generar nota final  |
-| 1.Ingresa un codigo de un estudiante no registrado | 1.1.Llevar a pantalla de generar nota final  |
+| 1.Los datos no son vacioss | 1.1.No almaceno. |
+| | 1.2.Mensaje en pantalla "Datos vacios".  |
+| | 1.3.Volver a pantalla de buscar estudiante. |
+| 2.Los datos no coinciden con un estudiante registrado |2.1.Mensaje en pantalla "Estudiante no registrado". |
+| | 2.2.Volver a pantalla de buscar estudiante. |
