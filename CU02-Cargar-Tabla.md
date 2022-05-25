@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre |  Cargar Tabla |
-| Descripción | Al generar la nota final del estudiante cargar los datos en una tabla con los datos del estudiante,la materia, las 4 notas ingresadas y la nota final calculada. |
+| Descripción | Al generar la nota final del estudiante se imprimen y se guardan  los datos en una tabla con los datos del estudiante,la materia, las 4 notas ingresadas y la nota final calculada. |
 | Datos entrada| Código del estudiante  (Obligatorio), nombre del estudiante  (Obligatorio),la materia(Obligatorio) y las 4 notas (Obligatorio). |
 | Datos salida| Tabla con datos |
 | Actor | usuario |
@@ -18,7 +18,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Recibir la nota final |  2. Generar datos en la tabla.  |
-
+|  |  3. Guardar datos.  |
 ## Excepciones
 
 | Paso | Solución|
