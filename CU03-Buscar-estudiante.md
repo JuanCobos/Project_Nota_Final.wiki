@@ -25,7 +25,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 1.Los datos no son vacioss | 1.1.No almaceno. |
+| 1.Los datos no son vacios | 1.1.No almaceno. |
 | | 1.2.Mensaje en pantalla "Datos vacios".  |
 | | 1.3.Volver a pantalla de buscar estudiante. |
 | 2.Los datos no coinciden con un estudiante registrado |2.1.Mensaje en pantalla "Estudiante no registrado". |
