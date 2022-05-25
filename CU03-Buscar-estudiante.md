@@ -1,9 +1,9 @@
-### Buscar-estudiante.
+### Buscar-estudiante
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
-| Nombre |  Registrar varios estudiantes. |
+| Nombre |  Buscar estudiante. |
 | Descripción |Al ingresar el codigo de un estudiante ya registrado, aparecerá los datos del estudiante,  Código del estudiante  , nombre del estudiante ,la materia, las 4 notas y la nota final. |
 | Datos entrada|  |
 | Datos salida| Tabla con datos |
