@@ -17,8 +17,8 @@
 ## Flujo
 | Actor | Sistema|
 | -----| ---- |
-| 1. Recibir el codigo |  2. Validar que el codigo ya halla sido registrado.  |
-| 3. Recibir la materia.  | 4.Validar que la materia coincida con el codigo del estudiante ya registrado. |
+| 1. Ingresar el codigo |  2. Validar que el codigo ya halla sido registrado.  |
+| 2. Escoger la materia.  | 4.Validar que la materia coincida con el codigo del estudiante ya registrado. |
 | 5. Imprimir los datos del estudiante registrado.  |  |
 
 ## Excepciones
